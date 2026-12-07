@@ -1,0 +1,2 @@
+azure-functions>=1.18,<2.0
+pandas>=2.2,<3.0

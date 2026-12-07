@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="api-base-url" content="">
+  <title>Genre-Based Recommendation System from a Catalogue of Titles</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Screen Picks home"><span class="brand-mark">S</span> Screen Picks</a>
+    <span class="topbar-note">A catalogue of stories</span>
+  </header>
+
+  <main id="top" class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">YOUR NEXT MOVIE, FOUND</p>
+      <h1 id="page-title">Genre-Based<br>Recommendation System from a Catalogue of Titles</h1>
+      <p class="intro-copy">Explore a hand-curated catalogue and find a film for the mood you are in.</p>
+      <div class="catalogue-count"><span class="count-dot"></span><span id="movie-count">Loading catalogue...</span></div>
+    </section>
+
+    <section class="controls" aria-label="Find a movie">
+      <form id="genre-form" class="control-group">
+        <label for="genre-select">Browse by genre</label>
+        <div class="control-row">
+          <select id="genre-select" required disabled>
+            <option value="">Loading genres...</option>
+          </select>
+          <button class="button button-primary" type="submit">Recommend</button>
+        </div>
+      </form>
+      <form id="search-form" class="control-group">
+        <label for="search-input">Search a title</label>
+        <div class="control-row">
+          <input id="search-input" type="search" placeholder="Try Inception" autocomplete="off" required>
+          <button class="button button-secondary" type="submit">Search</button>
+        </div>
+      </form>
+      <div class="random-group">
+        <span class="control-label">Need a surprise?</span>
+        <button id="random-button" class="button button-random" type="button">Pick a random movie</button>
+      </div>
+    </section>
+
+    <section class="results-section" aria-labelledby="results-heading">
+      <div class="results-heading-row">
+        <div>
+          <p class="eyebrow">THE LINEUP</p>
+          <h2 id="results-heading">Choose a genre to begin</h2>
+        </div>
+        <label class="sort-control" for="sort-select">Sort
+          <select id="sort-select" aria-label="Sort movie results">
+            <option value="rating">Top rated</option>
+            <option value="year">Newest first</option>
+          </select>
+        </label>
+      </div>
+      <p id="status-message" class="status-message" role="status" aria-live="polite">Connect the page to the recommendation API to load movies.</p>
+      <div id="movie-grid" class="movie-grid" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer class="footer"><span>Screen Picks</span><span>Made for movie night</span></footer>
+</body>
+</html>

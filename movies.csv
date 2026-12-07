@@ -1,0 +1,151 @@
+movie_id,title,genre,rating,release_year,description
+1,Die Hard,Action,8.2,1988,An off duty police officer battles terrorists inside a Los Angeles skyscraper.
+2,Mad Max: Fury Road,Action,8.1,2015,A determined driver leads a daring escape across a hostile desert.
+3,The Dark Knight,Action,9.0,2008,A masked hero faces a criminal mastermind who threatens Gotham City.
+4,Terminator 2: Judgment Day,Action,8.6,1991,A protector travels through time to stop a machine led apocalypse.
+5,Mission: Impossible - Fallout,Action,7.7,2018,An agent races to recover stolen plutonium before a global catastrophe.
+6,John Wick,Action,7.4,2014,A retired assassin returns to the underworld after a personal loss.
+7,Gladiator,Action,8.5,2000,A betrayed Roman general fights his way toward justice in the arena.
+8,The Bourne Identity,Action,7.8,2002,A man with no memory uncovers a dangerous past and remarkable skills.
+9,Black Panther,Action,7.3,2018,A new king must defend his nation and decide how to shape its future.
+10,The Avengers,Action,8.0,2012,An unlikely team of heroes unites to protect Earth from invasion.
+11,Top Gun: Maverick,Action,8.2,2022,A veteran pilot trains a new team for a high stakes mission.
+12,Speed,Action,7.3,1994,A city bus must stay above a dangerous speed while passengers seek safety.
+13,Kill Bill: Volume 1,Action,8.2,2003,A former assassin pursues revenge against members of her old team.
+14,Casino Royale,Action,8.0,2006,A newly promoted secret agent takes on a financier in a high stakes game.
+15,The Raid,Action,7.6,2011,An elite police unit fights its way through a gang controlled apartment block.
+16,Groundhog Day,Comedy,8.0,1993,A cynical weather reporter relives the same small town day repeatedly.
+17,Some Like It Hot,Comedy,8.2,1959,Two musicians disguise themselves to escape danger and join a touring band.
+18,The Grand Budapest Hotel,Comedy,8.1,2014,A hotel concierge and his lobby boy become involved in a family dispute.
+19,Bridesmaids,Comedy,6.8,2011,A bridesmaid struggles to keep pace with her friend's elaborate wedding plans.
+20,Superbad,Comedy,7.6,2007,Two friends try to make the most of their final days of high school.
+21,Mean Girls,Comedy,7.1,2004,A new student navigates the social rules of an American high school.
+22,The Big Lebowski,Comedy,8.1,1998,A laid back bowler is mistaken for a millionaire with the same name.
+23,Monty Python and the Holy Grail,Comedy,8.2,1975,King Arthur and his companions set out on an absurd quest.
+24,The Princess Bride,Comedy,8.0,1987,A farmhand sets out to rescue his true love in a storybook adventure.
+25,Airplane!,Comedy,7.7,1980,A former pilot must land a passenger plane during an unexpected crisis.
+26,School of Rock,Comedy,7.2,2003,A struggling musician poses as a teacher and starts a student band.
+27,Tootsie,Comedy,7.4,1982,A talented actor takes an unusual disguise to find steady work.
+28,Paddington 2,Comedy,7.8,2017,A polite bear tries to clear his name after a special book disappears.
+29,The Nice Guys,Comedy,7.4,2016,Two mismatched investigators search for a missing young woman in Los Angeles.
+30,Legally Blonde,Comedy,6.5,2001,A fashion minded graduate proves herself at a demanding law school.
+31,Pride and Prejudice,Romance,7.8,2005,A spirited young woman and a reserved gentleman reconsider first impressions.
+32,Before Sunrise,Romance,8.1,1995,Two travelers spend one night walking and talking through Vienna.
+33,When Harry Met Sally...,Romance,7.7,1989,Two longtime friends debate whether friendship can grow into love.
+34,The Notebook,Romance,7.8,2004,A devoted couple's relationship endures family pressure and changing years.
+35,La La Land,Romance,8.0,2016,A musician and an actor pursue their dreams while building a relationship.
+36,Notting Hill,Romance,7.2,1999,A bookseller and a famous actor form an unlikely connection in London.
+37,10 Things I Hate About You,Romance,7.3,1999,A high school student navigates a complicated plan and unexpected affection.
+38,The Big Sick,Romance,7.5,2017,A comedian and a graduate student face family expectations and a health crisis.
+39,Amelie,Romance,8.3,2001,A shy Parisian decides to quietly improve the lives of people around her.
+40,The Shape of Water,Romance,7.3,2017,A lonely cleaner forms a bond with a mysterious aquatic creature.
+41,Four Weddings and a Funeral,Romance,7.1,1994,A charming bachelor rethinks commitment after meeting someone at a wedding.
+42,Carol,Romance,7.2,2015,Two women form a deep connection while facing social constraints in the 1950s.
+43,The Fault in Our Stars,Romance,7.7,2014,Two teenagers find joy and meaning while coping with serious illness.
+44,Silver Linings Playbook,Romance,7.7,2012,Two neighbors find companionship while rebuilding their lives.
+45,The Princess Diaries,Romance,6.4,2001,A teenager learns she is heir to a small European kingdom.
+46,Se7en,Thriller,8.6,1995,Two detectives hunt a murderer whose crimes follow a grim pattern.
+47,The Silence of the Lambs,Thriller,8.6,1991,A young investigator seeks help from an imprisoned criminal profiler.
+48,Gone Girl,Thriller,8.1,2014,A husband's public story changes after his wife vanishes.
+49,Prisoners,Thriller,8.2,2013,A desperate father and a detective search for two missing children.
+50,Shutter Island,Thriller,8.2,2010,A federal marshal investigates a disappearance at a remote institution.
+51,No Country for Old Men,Thriller,8.2,2007,A chance discovery draws a hunter into a violent pursuit.
+52,The Sixth Sense,Thriller,8.2,1999,A child psychologist works with a boy who reports seeing the dead.
+53,Rear Window,Thriller,8.5,1954,A photographer confined at home becomes convinced he witnessed a crime.
+54,Zodiac,Thriller,7.7,2007,Reporters and investigators pursue an elusive serial killer in California.
+55,The Departed,Thriller,8.5,2006,An undercover officer and a criminal informant infiltrate rival groups.
+56,Black Swan,Thriller,8.0,2010,A dedicated dancer faces intense pressure while preparing for a major role.
+57,Nightcrawler,Thriller,7.8,2014,A freelance cameraman pushes ethical boundaries to capture breaking news.
+58,The Girl with the Dragon Tattoo,Thriller,7.8,2011,A journalist and a hacker investigate a decades old disappearance.
+59,The Fugitive,Thriller,7.8,1993,A doctor escapes custody and tries to prove he was framed.
+60,Get Out,Horror,7.8,2017,A weekend visit reveals unsettling secrets at his partner's family home.
+61,The Exorcist,Horror,8.1,1973,A family seeks help when a child displays frightening behavior.
+62,The Shining,Horror,8.4,1980,A winter caretaker and his family face disturbing events at an isolated hotel.
+63,A Nightmare on Elm Street,Horror,7.4,1984,Teenagers discover that a threatening figure haunts their dreams.
+64,The Thing,Horror,8.2,1982,Researchers in Antarctica confront an organism that can imitate life.
+65,Hereditary,Horror,7.3,2018,A family uncovers unsettling truths after the death of its matriarch.
+66,The Conjuring,Horror,7.5,2013,Paranormal investigators visit a family troubled by strange events.
+67,Alien,Horror,8.5,1979,A space crew faces a deadly life form aboard its isolated ship.
+68,The Babadook,Horror,6.8,2014,A mother and son confront a frightening presence from a storybook.
+69,It,Horror,7.3,2017,A group of children face a shape shifting threat in their hometown.
+70,The Texas Chain Saw Massacre,Horror,7.4,1974,Travelers encounter danger at a remote farmhouse in Texas.
+71,The Ring,Horror,7.1,2002,A journalist investigates a mysterious recording linked to strange deaths.
+72,Train to Busan,Horror,7.6,2016,Passengers struggle to survive an outbreak aboard a fast moving train.
+73,The Witch,Horror,6.9,2015,A family living on the edge of a forest faces growing suspicion and fear.
+74,Insidious,Horror,6.8,2010,Parents seek answers when their child falls into an unexplained state.
+75,Jurassic Park,Adventure,8.2,1993,Visitors explore a wildlife park where prehistoric animals roam.
+76,Indiana Jones and the Raiders of the Lost Ark,Adventure,8.4,1981,An archaeologist races to find a legendary artifact before his rivals.
+77,The Lord of the Rings: The Fellowship of the Ring,Adventure,8.9,2001,A diverse fellowship begins a perilous journey to destroy a powerful ring.
+78,Pirates of the Caribbean: The Curse of the Black Pearl,Adventure,8.1,2003,A blacksmith joins a pirate captain to rescue a kidnapped governor's daughter.
+79,The Mummy,Adventure,7.1,1999,Adventurers awaken an ancient force while searching Egyptian ruins.
+80,Life of Pi,Adventure,7.9,2012,A young sailor survives a shipwreck alongside an unexpected companion.
+81,The Revenant,Adventure,7.8,2015,A frontiersman struggles to survive and return through a winter wilderness.
+82,The Goonies,Adventure,7.7,1985,Friends follow an old map in search of a legendary pirate's treasure.
+83,The Secret Life of Walter Mitty,Adventure,7.3,2013,A cautious worker embarks on a real journey beyond his daydreams.
+84,The African Queen,Adventure,7.7,1951,Two travelers navigate a dangerous river during wartime.
+85,National Treasure,Adventure,6.9,2004,A historian follows clues to find a hidden treasure.
+86,The Lost City of Z,Adventure,6.6,2016,A British explorer searches the Amazon for a lost civilization.
+87,The Jungle Book,Adventure,7.4,2016,A boy raised in the jungle encounters its many inhabitants.
+88,The Adventures of Tintin,Adventure,7.3,2011,A young reporter follows a clue toward a lost ship and its treasure.
+89,The Martian,Sci-Fi,8.0,2015,An astronaut stranded on Mars uses science and ingenuity to survive.
+90,Interstellar,Sci-Fi,8.7,2014,Explorers travel beyond Earth in search of a future for humanity.
+91,Arrival,Sci-Fi,7.9,2016,A linguist works to communicate with visitors who arrive on Earth.
+92,Blade Runner 2049,Sci-Fi,8.0,2017,A replicant detective uncovers a secret that could change society.
+93,2001: A Space Odyssey,Sci-Fi,8.3,1968,A space mission encounters a mysterious object and an advanced computer.
+94,Inception,Sci-Fi,8.8,2010,A skilled team enters dreams to plant an idea in a target's mind.
+95,The Matrix,Sci-Fi,8.7,1999,A computer programmer discovers that reality is not what it seems.
+96,Back to the Future,Sci-Fi,8.5,1985,A teenager travels to the past and must help his parents meet.
+97,E.T. the Extra-Terrestrial,Sci-Fi,7.9,1982,A boy helps a stranded visitor contact its home.
+98,Ex Machina,Sci-Fi,7.7,2014,A programmer evaluates an advanced artificial intelligence at a remote estate.
+99,Her,Sci-Fi,8.0,2013,A lonely writer develops a relationship with an intelligent operating system.
+100,The Fifth Element,Sci-Fi,7.6,1997,A cab driver becomes involved in a mission to protect the future.
+101,Star Wars: A New Hope,Sci-Fi,8.6,1977,A farm boy joins a rebellion against an oppressive galactic empire.
+102,The Terminator,Sci-Fi,8.1,1984,A soldier travels through time to protect a woman from a machine.
+103,The Shawshank Redemption,Drama,9.3,1994,Two prisoners build a lasting friendship while holding on to hope.
+104,Forrest Gump,Drama,8.8,1994,A kind hearted man reflects on the unexpected events of his life.
+105,The Green Mile,Drama,8.6,1999,A prison guard encounters a prisoner with a remarkable gift.
+106,12 Angry Men,Drama,9.0,1957,A juror encourages careful discussion during a difficult deliberation.
+107,Good Will Hunting,Drama,8.3,1997,A gifted young man finds guidance through an unexpected friendship.
+108,The Godfather,Drama,9.2,1972,A powerful family confronts loyalty and change across generations.
+109,Whiplash,Drama,8.5,2014,A determined drummer faces the demands of an exacting instructor.
+110,The Social Network,Drama,7.8,2010,A college project grows into a major technology company.
+111,Moonlight,Drama,7.4,2016,A young man searches for identity and belonging through three stages of life.
+112,Spotlight,Drama,8.1,2015,Journalists investigate a story with far reaching consequences.
+113,Manchester by the Sea,Drama,7.8,2016,A withdrawn caretaker returns home to look after his teenage nephew.
+114,The Pianist,Drama,8.5,2002,A musician struggles to survive during the occupation of Warsaw.
+115,A Beautiful Mind,Drama,8.2,2001,A talented mathematician balances ambitious work with personal challenges.
+116,The Lion King,Animation,8.5,1994,A young lion grows into his responsibilities after leaving home.
+117,Toy Story,Animation,8.3,1995,Toys come to life and learn to share the attention of their owner.
+118,Finding Nemo,Animation,8.2,2003,A cautious clownfish crosses the ocean to find his missing son.
+119,Spirited Away,Animation,8.6,2001,A girl enters a mysterious world and works to free her parents.
+120,Spider-Man: Into the Spider-Verse,Animation,8.4,2018,A teenager meets heroes from other dimensions and discovers his own potential.
+121,Up,Animation,8.3,2009,A widower and an eager young explorer set off on an unexpected trip.
+122,Inside Out,Animation,8.1,2015,A young girl's emotions help her adjust to a major family move.
+123,Shrek,Animation,7.9,2001,A solitary ogre sets out on a quest with an unusually talkative companion.
+124,My Neighbor Totoro,Animation,8.1,1988,Two sisters discover friendly spirits near their countryside home.
+125,The Incredibles,Animation,8.0,2004,A family of superheroes tries to live quietly before a new threat appears.
+126,How to Train Your Dragon,Animation,8.1,2010,A young Viking forms an unexpected friendship with a dragon.
+127,Coco,Animation,8.4,2017,A young musician visits a colorful world while learning about his family.
+128,Ratatouille,Animation,8.1,2007,A talented rat dreams of cooking in a celebrated Paris restaurant.
+129,The Iron Giant,Animation,8.1,1999,A boy befriends a giant robot that has fallen from the sky.
+130,Knives Out,Mystery,7.9,2019,A detective investigates a celebrated author's suspicious death.
+131,The Maltese Falcon,Mystery,7.9,1941,A private detective navigates a case involving a valuable statue.
+132,Clue,Mystery,7.3,1985,Dinner guests try to solve a series of crimes at a mansion.
+133,Murder on the Orient Express,Mystery,7.2,1974,A famous detective investigates a murder aboard a stopped train.
+134,The Hound of the Baskervilles,Mystery,7.5,1939,Sherlock Holmes investigates a family legend and a mysterious death.
+135,The Kid Detective,Mystery,6.7,2020,A once celebrated child detective investigates a troubling local case.
+136,Enola Holmes,Mystery,6.6,2020,A clever young detective searches for her missing mother.
+137,The Thin Man,Mystery,7.9,1934,A retired detective and his wife investigate a disappearance.
+138,The Last of Sheila,Mystery,7.3,1973,A group of guests play a clue based game aboard a yacht.
+139,The Name of the Rose,Mystery,7.7,1986,A monk investigates a series of deaths at a remote abbey.
+140,The Secret in Their Eyes,Mystery,8.2,2009,A retired legal investigator revisits an unresolved case.
+141,Gosford Park,Mystery,7.2,2001,A weekend gathering at an English estate ends in a murder investigation.
+142,The Body,Mystery,7.6,2012,A detective investigates a disappearance from a morgue.
+143,Searching,Mystery,7.6,2018,A father searches digital clues after his daughter disappears.
+144,The Perks of Being a Wallflower,Drama,7.9,2012,A reserved teenager finds friendship while adjusting to high school.
+145,The Breakfast Club,Drama,7.8,1985,Five students from different groups discover common ground during detention.
+146,The Truman Show,Drama,8.2,1998,A man begins to question the carefully managed world around him.
+147,Rocky,Drama,8.1,1976,A small time boxer receives a rare chance to compete for a title.
+148,Hidden Figures,Drama,7.8,2016,Three mathematicians make vital contributions to an early space program.
+149,The Sound of Music,Drama,8.1,1965,A governess brings music and fresh perspective to a family in Austria.
+150,Cast Away,Adventure,7.8,2000,A stranded logistics worker learns to survive on a remote island.
